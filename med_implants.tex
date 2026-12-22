@@ -10,6 +10,8 @@
 \usepackage{booktabs}
 \usepackage{longtable}
 \setcounter{tocdepth}{0}
+\counterwithin*{chapter}{part}
+\renewcommand{\theHchapter}{\thepart.\arabic{chapter}}
 \hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black,pdftitle={Encyclopedia of Medical Implants},pdfauthor={}}
 \setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=4pt}
 \setlist[description]{leftmargin=!,labelwidth=2.3cm,itemsep=4pt}
@@ -93,23 +95,23 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Orthopaedic implants replace joints, stabilize fractures, reconstruct bone, or support soft-tissue healing. Choice reflects anatomy, activity, bone quality, diagnosis, and expected durability.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/001_total_hip_replacement}
-\input{chapters/002_partial_hip_replacement}
-\input{chapters/003_total_knee_replacement}
-\input{chapters/004_partial_knee_replacement}
-\input{chapters/005_shoulder_replacement}
-\input{chapters/006_reverse_shoulder_replacement}
-\input{chapters/007_elbow_replacement}
 \input{chapters/008_ankle_replacement}
-\input{chapters/009_wrist_and_finger_joint_replacements}
+\input{chapters/014_artificial_bone_grafts}
+\input{chapters/013_bone_anchors}
 \input{chapters/010_bone_plates_and_screws}
+\input{chapters/007_elbow_replacement}
 \input{chapters/011_intramedullary_nails}
 \input{chapters/012_kirschner_wires_and_bone_staples}
-\input{chapters/013_bone_anchors}
-\input{chapters/014_artificial_bone_grafts}
-\input{chapters/015_meniscal_implants_and_cartilage_scaffolds}
 \input{chapters/016_limb_lengthening_nails}
+\input{chapters/015_meniscal_implants_and_cartilage_scaffolds}
+\input{chapters/002_partial_hip_replacement}
+\input{chapters/004_partial_knee_replacement}
+\input{chapters/006_reverse_shoulder_replacement}
+\input{chapters/005_shoulder_replacement}
+\input{chapters/001_total_hip_replacement}
+\input{chapters/003_total_knee_replacement}
 \input{chapters/017_tumour_endoprostheses}
+\input{chapters/009_wrist_and_finger_joint_replacements}
 \clinical{Fracture fixation and joint replacement have distinct goals and failure modes. Infection, nonunion, malalignment, loosening, wear, instability, and periprosthetic fracture are among the issues considered in follow-up.}
 
 
@@ -121,14 +123,14 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Spinal implants stabilize, decompress indirectly, reconstruct, or replace a motion segment. Their role depends on the underlying pathology and the operative plan.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/018_pedicle_screws_and_spinal_rods}
-\input{chapters/019_spinal_fixation_plates}
-\input{chapters/020_interbody_fusion_cages_and_expandable_spinal_cages}
 \input{chapters/021_artificial_cervical_and_lumbar_discs}
-\input{chapters/022_vertebral_body_replacement_implants}
+\input{chapters/020_interbody_fusion_cages_and_expandable_spinal_cages}
 \input{chapters/023_interspinous_spacers}
+\input{chapters/018_pedicle_screws_and_spinal_rods}
 \input{chapters/024_sacroiliac_joint_fusion_implants}
+\input{chapters/019_spinal_fixation_plates}
 \input{chapters/025_spinal_tethering_implants}
+\input{chapters/022_vertebral_body_replacement_implants}
 \clinical{Potential concerns include neural or vascular injury, nonunion, implant malposition, adjacent-level change, infection, and revision. Device selection and imaging follow-up are procedure-specific.}
 
 
@@ -140,12 +142,12 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape These implants reinforce, replace, attach, or scaffold soft tissues. Many depend on biological incorporation and rehabilitation.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/026_artificial_anterior_and_posterior_cruciate_ligaments}
-\input{chapters/027_tendon_reinforcement_implants_and_rotator_cuff_scaffolds}
-\input{chapters/028_suture_anchors}
-\input{chapters/029_interference_screws_and_cortical_fixation_buttons}
-\input{chapters/030_artificial_ligament_augmentation_devices}
 \input{chapters/031_acellular_dermal_matrices}
+\input{chapters/026_artificial_anterior_and_posterior_cruciate_ligaments}
+\input{chapters/030_artificial_ligament_augmentation_devices}
+\input{chapters/029_interference_screws_and_cortical_fixation_buttons}
+\input{chapters/028_suture_anchors}
+\input{chapters/027_tendon_reinforcement_implants_and_rotator_cuff_scaffolds}
 \clinical{Graft choice, tissue quality, fixation strength, rehabilitation, and biologic integration all affect results. Scaffolds and matrices are not interchangeable across indications.}
 
 
@@ -157,20 +159,20 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Cardiovascular implants restore rhythm, replace or repair valves, maintain blood flow, or close abnormal communications. Antithrombotic treatment and imaging or device surveillance may be part of care.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/032_cardiac_pacemakers_and_leadless_pacemakers}
-\input{chapters/033_implantable_cardioverter_defibrillators_icds}
-\input{chapters/034_cardiac_resynchronisation_devices}
-\input{chapters/035_mechanical_and_biological_heart_valves}
-\input{chapters/036_transcatheter_aortic_valves}
-\input{chapters/037_mitral_and_tricuspid_valve_implants}
 \input{chapters/038_annuloplasty_rings}
-\input{chapters/039_coronary_artery_stents}
-\input{chapters/040_ventricular_assist_devices}
-\input{chapters/041_total_artificial_hearts}
 \input{chapters/042_atrial_septal_defect_ventricular_septal_defect_and_patent_foramen_ovale_closure_devices}
-\input{chapters/043_left_atrial_appendage_occlusion_devices}
-\input{chapters/044_transcatheter_edge_to_edge_valve_repair_devices}
+\input{chapters/032_cardiac_pacemakers_and_leadless_pacemakers}
+\input{chapters/034_cardiac_resynchronisation_devices}
+\input{chapters/039_coronary_artery_stents}
 \input{chapters/045_implantable_cardiac_monitors}
+\input{chapters/033_implantable_cardioverter_defibrillators_icds}
+\input{chapters/043_left_atrial_appendage_occlusion_devices}
+\input{chapters/035_mechanical_and_biological_heart_valves}
+\input{chapters/037_mitral_and_tricuspid_valve_implants}
+\input{chapters/041_total_artificial_hearts}
+\input{chapters/036_transcatheter_aortic_valves}
+\input{chapters/044_transcatheter_edge_to_edge_valve_repair_devices}
+\input{chapters/040_ventricular_assist_devices}
 \clinical{The intended effect, anatomy, rhythm indication, and competing treatments determine suitability. Thrombosis, bleeding, infection, embolisation, structural deterioration, and device interactions require attention.}
 
 
@@ -182,13 +184,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Vascular implants support, replace, or intentionally occlude blood vessels. Their performance depends on flow, vessel size, landing zones, and long-term patency.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/046_peripheral_carotid_renal_and_iliac_artery_stents}
-\input{chapters/047_venous_stents}
 \input{chapters/048_aortic_stent_grafts}
-\input{chapters/049_vascular_bypass_grafts_and_haemodialysis_vascular_grafts}
-\input{chapters/050_inferior_vena_cava_filters}
-\input{chapters/051_vascular_occlusion_plugs_and_embolisation_coils}
 \input{chapters/052_flow_diverting_stents}
+\input{chapters/050_inferior_vena_cava_filters}
+\input{chapters/046_peripheral_carotid_renal_and_iliac_artery_stents}
+\input{chapters/049_vascular_bypass_grafts_and_haemodialysis_vascular_grafts}
+\input{chapters/051_vascular_occlusion_plugs_and_embolisation_coils}
+\input{chapters/047_venous_stents}
 \clinical{Patency, migration, restenosis, thrombosis, bleeding, and access complications are relevant. Filter retrieval and graft surveillance depend on device and indication.}
 
 
@@ -200,18 +202,18 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Neurosurgical implants provide neuromodulation, fluid diversion, cranial reconstruction, or targeted therapy. Programming and longitudinal clinical review are often integral to active systems.}\end{center}
 \clearpage
 \endgroup
+\input{chapters/063_artificial_dura_mater_grafts}
+\input{chapters/062_brain_computer_interface_implants}
+\input{chapters/061_cerebral_aneurysm_clips}
+\input{chapters/060_cranial_fixation_plates_and_cranioplasty_implants}
 \input{chapters/053_deep_brain_stimulators}
+\input{chapters/059_intracranial_pressure_monitoring_implants}
+\input{chapters/064_intrathecal_baclofen_pumps}
+\input{chapters/057_peripheral_nerve_stimulators}
+\input{chapters/056_responsive_neurostimulation_devices}
 \input{chapters/054_spinal_cord_stimulators}
 \input{chapters/055_vagus_nerve_stimulators}
-\input{chapters/056_responsive_neurostimulation_devices}
-\input{chapters/057_peripheral_nerve_stimulators}
 \input{chapters/058_ventriculoperitoneal_and_ventriculoatrial_shunts}
-\input{chapters/059_intracranial_pressure_monitoring_implants}
-\input{chapters/060_cranial_fixation_plates_and_cranioplasty_implants}
-\input{chapters/061_cerebral_aneurysm_clips}
-\input{chapters/062_brain_computer_interface_implants}
-\input{chapters/063_artificial_dura_mater_grafts}
-\input{chapters/064_intrathecal_baclofen_pumps}
 \clinical{Shunt obstruction or infection, lead migration, stimulation effects, wound problems, and battery or pump maintenance are important considerations. Neural interfaces remain an evolving field.}
 
 
@@ -223,17 +225,17 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Ophthalmic implants restore optical function, support ocular structures, or deliver therapy. Small positional changes can have substantial functional effects.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/065_monofocal_multifocal_toric_and_extended_depth_of_focus_intraocular_lenses}
-\input{chapters/066_phakic_intraocular_lenses}
-\input{chapters/067_artificial_iris_implants}
-\input{chapters/068_glaucoma_drainage_implants_and_trabecular_micro_bypass_stents}
-\input{chapters/069_retinal_prostheses}
 \input{chapters/070_artificial_corneas}
-\input{chapters/071_orbital_implants}
-\input{chapters/072_scleral_buckles}
+\input{chapters/067_artificial_iris_implants}
 \input{chapters/073_capsular_tension_rings}
+\input{chapters/068_glaucoma_drainage_implants_and_trabecular_micro_bypass_stents}
 \input{chapters/074_intracorneal_ring_segments}
 \input{chapters/075_intravitreal_drug_delivery_implants}
+\input{chapters/065_monofocal_multifocal_toric_and_extended_depth_of_focus_intraocular_lenses}
+\input{chapters/071_orbital_implants}
+\input{chapters/066_phakic_intraocular_lenses}
+\input{chapters/069_retinal_prostheses}
+\input{chapters/072_scleral_buckles}
 \clinical{Vision, pressure, inflammation, infection, implant position, and the need for repeat treatment guide assessment. Ophthalmic implants require specialist follow-up.}
 
 
@@ -245,12 +247,12 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Hearing implants deliver sound through electrical stimulation, bone conduction, or mechanical middle-ear motion. Candidacy includes audiological and anatomical evaluation.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/076_cochlear_implants}
+\input{chapters/079_active_middle_ear_implants}
 \input{chapters/077_auditory_brainstem_implants}
 \input{chapters/078_bone_anchored_hearing_implants}
-\input{chapters/079_active_middle_ear_implants}
-\input{chapters/080_stapes_prostheses}
+\input{chapters/076_cochlear_implants}
 \input{chapters/081_partial_and_total_ossicular_replacement_prostheses}
+\input{chapters/080_stapes_prostheses}
 \input{chapters/082_tympanostomy_tubes}
 \clinical{Rehabilitation, mapping, wound care, device retention, infection, and residual hearing are part of outcome assessment.}
 
@@ -263,13 +265,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Dental implants support individual teeth or larger prostheses. Bone volume, oral hygiene, loading, and restorative planning affect long-term performance.}\end{center}
 \clearpage
 \endgroup
+\input{chapters/089_dental_bone_grafts}
 \input{chapters/083_endosteal_dental_implants}
+\input{chapters/087_implant_supported_dental_bridges_and_dentures}
+\input{chapters/086_mini_dental_implants}
+\input{chapters/088_orthodontic_temporary_anchorage_devices}
 \input{chapters/084_subperiosteal_dental_implants}
 \input{chapters/085_zygomatic_and_pterygoid_implants}
-\input{chapters/086_mini_dental_implants}
-\input{chapters/087_implant_supported_dental_bridges_and_dentures}
-\input{chapters/088_orthodontic_temporary_anchorage_devices}
-\input{chapters/089_dental_bone_grafts}
 \clinical{Peri-implant inflammation, failure of integration, prosthetic complications, and maintenance needs should be discussed in treatment planning.}
 
 
@@ -281,13 +283,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape These devices reconstruct facial skeleton and soft tissue or replace selected joints and contours. Functional, aesthetic, and psychosocial goals may all matter.}\end{center}
 \clearpage
 \endgroup
+\input{chapters/093_chin_and_cheek_implants}
+\input{chapters/095_facial_reconstruction_meshes}
 \input{chapters/090_mandibular_reconstruction_plates}
 \input{chapters/091_maxillary_reconstruction_implants}
-\input{chapters/092_temporomandibular_joint_prostheses}
-\input{chapters/093_chin_and_cheek_implants}
 \input{chapters/094_orbital_floor_implants}
-\input{chapters/095_facial_reconstruction_meshes}
 \input{chapters/096_palatal_implants}
+\input{chapters/092_temporomandibular_joint_prostheses}
 
 
 \begingroup
@@ -298,13 +300,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Thoracic implants maintain airway patency, alter airflow, pace breathing-related muscles, or reconstruct chest structures.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/097_tracheal_and_bronchial_stents}
-\input{chapters/098_endobronchial_valves_and_coils}
-\input{chapters/099_diaphragm_pacing_devices}
-\input{chapters/100_hypoglossal_nerve_stimulators}
-\input{chapters/101_rib_fixation_plates_and_sternal_fixation_implants}
 \input{chapters/102_chest_wall_reconstruction_prostheses}
+\input{chapters/099_diaphragm_pacing_devices}
+\input{chapters/098_endobronchial_valves_and_coils}
+\input{chapters/100_hypoglossal_nerve_stimulators}
 \input{chapters/103_pleural_access_ports}
+\input{chapters/101_rib_fixation_plates_and_sternal_fixation_implants}
+\input{chapters/097_tracheal_and_bronchial_stents}
 \clinical{Airway obstruction, migration, secretion retention, infection, and effects on breathing require indication-specific monitoring.}
 
 
@@ -316,13 +318,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape ENT implants restore voice, support nasal or sinus structures, or maintain drainage and ventilation.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/104_vocal_cord_medialisation_implants}
-\input{chapters/105_laryngeal_framework_implants}
-\input{chapters/106_tracheoesophageal_voice_prostheses}
-\input{chapters/107_nasal_septal_buttons_and_nasal_valve_support_implants}
-\input{chapters/108_lacrimal_drainage_stents}
 \input{chapters/109_drug_eluting_sinus_implants}
 \input{chapters/110_eustachian_tube_ventilation_implants}
+\input{chapters/108_lacrimal_drainage_stents}
+\input{chapters/105_laryngeal_framework_implants}
+\input{chapters/107_nasal_septal_buttons_and_nasal_valve_support_implants}
+\input{chapters/106_tracheoesophageal_voice_prostheses}
+\input{chapters/104_vocal_cord_medialisation_implants}
 
 
 \begingroup
@@ -333,14 +335,14 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Gastrointestinal implants maintain luminal patency, modulate motility or sphincter function, or support reconstruction.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/111_oesophageal_duodenal_and_colonic_stents}
-\input{chapters/112_gastric_electrical_stimulators}
 \input{chapters/113_adjustable_gastric_bands}
-\input{chapters/114_biliary_and_pancreatic_duct_stents}
-\input{chapters/115_magnetic_sphincter_augmentation_devices}
 \input{chapters/116_artificial_anal_sphincters}
-\input{chapters/117_sacral_nerve_stimulators}
+\input{chapters/114_biliary_and_pancreatic_duct_stents}
+\input{chapters/112_gastric_electrical_stimulators}
 \input{chapters/118_gastrointestinal_anastomotic_compression_devices}
+\input{chapters/115_magnetic_sphincter_augmentation_devices}
+\input{chapters/111_oesophageal_duodenal_and_colonic_stents}
+\input{chapters/117_sacral_nerve_stimulators}
 \clinical{Temporary stents may migrate, obstruct, or require removal. Function, nutrition, pain, and device-related complications inform follow-up.}
 
 
@@ -352,10 +354,10 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Hernia meshes reinforce tissue under tension or bridge defects. Material and placement plane are selected according to anatomy and clinical context.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/119_inguinal_umbilical_incisional_and_ventral_hernia_meshes}
-\input{chapters/120_hiatal_and_parastomal_hernia_meshes}
 \input{chapters/121_biological_surgical_meshes}
 \input{chapters/122_bioresorbable_surgical_meshes}
+\input{chapters/120_hiatal_and_parastomal_hernia_meshes}
+\input{chapters/119_inguinal_umbilical_incisional_and_ventral_hernia_meshes}
 \clinical{Pain, recurrence, infection, adhesion, erosion, and mesh contraction are among outcomes considered. Mesh choice and surgical technique are closely linked.}
 
 
@@ -367,13 +369,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Urological implants support drainage, continence, sexual function, or neuromodulation.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/123_ureteral_stents}
-\input{chapters/124_urethral_stents}
 \input{chapters/125_artificial_urinary_sphincters_and_male_urinary_slings}
 \input{chapters/126_inflatable_and_malleable_penile_prostheses}
-\input{chapters/127_testicular_prostheses}
 \input{chapters/128_prostatic_urethral_lift_implants}
 \input{chapters/129_sacral_neuromodulation_devices}
+\input{chapters/127_testicular_prostheses}
+\input{chapters/123_ureteral_stents}
+\input{chapters/124_urethral_stents}
 \clinical{Counselling includes expected function, maintenance, infection or erosion risk, and the possibility of revision or explantation.}
 
 
@@ -385,11 +387,11 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape This category includes contraceptive devices, pelvic support materials, and implants used to support pregnancy or continence.}\end{center}
 \clearpage
 \endgroup
+\input{chapters/134_cervical_cerclage_implants}
 \input{chapters/130_copper_and_hormonal_intrauterine_devices}
-\input{chapters/131_subdermal_contraceptive_implants}
 \input{chapters/132_midurethral_slings}
 \input{chapters/133_pelvic_organ_prolapse_meshes_and_sacrocolpopexy_meshes}
-\input{chapters/134_cervical_cerclage_implants}
+\input{chapters/131_subdermal_contraceptive_implants}
 \clinical{Device choice must account for reproductive goals, anatomy, symptoms, alternatives, and jurisdiction-specific labeling. Mesh-related concerns require careful counselling.}
 
 
@@ -401,10 +403,10 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Breast implants restore or alter breast volume, commonly in reconstruction or augmentation. Expanders may be used in staged reconstruction.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/135_silicone_and_saline_breast_implants}
-\input{chapters/136_breast_tissue_expanders}
 \input{chapters/137_breast_reconstruction_scaffolds}
+\input{chapters/136_breast_tissue_expanders}
 \input{chapters/138_implantable_breast_tissue_markers}
+\input{chapters/135_silicone_and_saline_breast_implants}
 \clinical{Counselling should cover surveillance, rupture or deflation, capsular contracture, reoperation, and device-specific rare complications.}
 
 
@@ -416,11 +418,11 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape These implants augment or reconstruct soft-tissue contours. Careful selection and realistic discussion of goals, risks, and maintenance are essential.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/139_gluteal_calf_and_pectoral_implants}
 \input{chapters/140_biceps_and_triceps_implants}
+\input{chapters/143_dermal_regeneration_matrices}
+\input{chapters/139_gluteal_calf_and_pectoral_implants}
 \input{chapters/141_nasal_lip_and_temporal_implants}
 \input{chapters/142_soft_tissue_augmentation_implants}
-\input{chapters/143_dermal_regeneration_matrices}
 \input{chapters/144_subcutaneous_tissue_expanders}
 \clinical{Infection, displacement, visibility, asymmetry, wound problems, and dissatisfaction with appearance can lead to revision. Device and site strongly affect risk.}
 
@@ -433,11 +435,11 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Metabolic implants deliver medication, monitor glucose, or aim to restore endocrine function. Availability ranges from established wearable-linked systems to experimental constructs.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/145_implantable_insulin_pumps}
-\input{chapters/146_implantable_continuous_glucose_monitoring_sensors}
-\input{chapters/147_hormone_releasing_pellets}
-\input{chapters/148_encapsulated_pancreatic_islet_implants}
 \input{chapters/149_bioartificial_pancreas_implants}
+\input{chapters/148_encapsulated_pancreatic_islet_implants}
+\input{chapters/147_hormone_releasing_pellets}
+\input{chapters/146_implantable_continuous_glucose_monitoring_sensors}
+\input{chapters/145_implantable_insulin_pumps}
 \clinical{Glycaemic outcomes, device reliability, biocompatibility, immunologic protection, and access to replacement or rescue therapy are key issues. Experimental status should be verified locally.}
 
 
@@ -449,13 +451,13 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Drug-delivery implants provide local or sustained medication exposure. Release profile, dose, duration, and retrieval or degradation plan are central design features.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/150_implantable_chemotherapy_ports}
-\input{chapters/151_implantable_infusion_pumps}
-\input{chapters/152_intrathecal_pain_medication_pumps}
 \input{chapters/153_antibiotic_releasing_implants}
 \input{chapters/154_biodegradable_drug_eluting_wafers}
 \input{chapters/155_hormonal_drug_delivery_implants}
+\input{chapters/150_implantable_chemotherapy_ports}
+\input{chapters/151_implantable_infusion_pumps}
 \input{chapters/156_implantable_opioid_antagonist_delivery_systems}
+\input{chapters/152_intrathecal_pain_medication_pumps}
 \clinical{Dose interruption, infection, catheter failure, drug toxicity, interactions, and safe refill or removal procedures require planning.}
 
 
@@ -467,12 +469,12 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape Oncology implants mark targets, deliver radiation or drugs, or reconstruct tissues after tumour treatment. Multidisciplinary planning is routine.}\end{center}
 \clearpage
 \endgroup
-\input{chapters/157_brachytherapy_radioactive_seeds}
 \input{chapters/158_brachytherapy_applicator_implants}
+\input{chapters/157_brachytherapy_radioactive_seeds}
 \input{chapters/159_fiducial_markers}
-\input{chapters/160_tumour_reconstruction_prostheses}
-\input{chapters/161_radioactive_microspheres}
 \input{chapters/162_intracavitary_chemotherapy_implants}
+\input{chapters/161_radioactive_microspheres}
+\input{chapters/160_tumour_reconstruction_prostheses}
 \clinical{Radiation safety, dosimetry, placement accuracy, tumour response, and coordination with surgery and systemic therapy are essential.}
 
 
@@ -484,16 +486,16 @@ The short device profiles throughout this book summarize common benefit, trade-o
 \begin{center}\parbox{0.82\textwidth}{\centering\large\itshape This field includes proof-of-concept systems and technologies at different stages of translation. Research findings do not establish routine clinical availability.}\end{center}
 \clearpage
 \endgroup
+\input{chapters/169_artificial_kidney_implants}
+\input{chapters/171_bioengineered_cartilage_implants}
 \input{chapters/163_bioengineered_organ_implants}
 \input{chapters/164_bioprinted_tissue_implants}
-\input{chapters/165_implantable_biosensors}
-\input{chapters/166_wireless_neural_interfaces}
-\input{chapters/167_smart_orthopaedic_implants}
 \input{chapters/168_bioresorbable_electronic_implants}
-\input{chapters/169_artificial_kidney_implants}
+\input{chapters/165_implantable_biosensors}
 \input{chapters/170_implantable_oxygenation_devices}
-\input{chapters/171_bioengineered_cartilage_implants}
+\input{chapters/167_smart_orthopaedic_implants}
 \input{chapters/172_stem_cell_containing_tissue_scaffolds}
+\input{chapters/166_wireless_neural_interfaces}
 \clinical{Translation requires evidence of reproducible manufacture, durable benefit, acceptable degradation or maintenance, and meaningful comparison with existing care. Trial participation and regulatory status must be confirmed through authoritative local sources.}
 
 
@@ -516,199 +518,199 @@ This appendix provides a quick-reference editorial map of all 22 specialty Parts
 \endfoot
 \bottomrule
 \endlastfoot
-Part 1: Orthopaedic implants & Total hip replacement & Passive & Long-term / permanent \\
- & Partial hip replacement & Passive & Long-term / permanent \\
- & Total knee replacement & Passive & Long-term / permanent \\
- & Partial knee replacement & Passive & Long-term / permanent \\
- & Shoulder replacement & Passive & Long-term / permanent \\
- & Reverse shoulder replacement & Passive & Long-term / permanent \\
- & Elbow replacement & Passive & Long-term / permanent \\
- & Ankle replacement & Passive & Long-term / permanent \\
- & Wrist and finger joint replacements & Passive & Long-term / permanent \\
- & Bone plates and screws & Passive & Long-term / permanent \\
- & Intramedullary nails & Passive & Long-term / permanent \\
- & Kirschner wires and bone staples & Passive & Temporary \\
- & Bone anchors & Passive & Long-term / permanent \\
- & Artificial bone grafts & Biologic / resorbable & Long-term / permanent \\
- & Meniscal implants and cartilage scaffolds & Biologic / resorbable & Long-term / permanent \\
- & Limb lengthening nails & Passive & Long-term / permanent \\
- & Tumour endoprostheses & Passive & Long-term / permanent \\
+Part 1: Orthopaedic implants & 1. Ankle replacement & Passive & Long-term / permanent \\
+ & 2. Artificial bone grafts & Biologic / resorbable & Long-term / permanent \\
+ & 3. Bone anchors & Passive & Long-term / permanent \\
+ & 4. Bone plates and screws & Passive & Long-term / permanent \\
+ & 5. Elbow replacement & Passive & Long-term / permanent \\
+ & 6. Intramedullary nails & Passive & Long-term / permanent \\
+ & 7. Kirschner wires and bone staples & Passive & Temporary \\
+ & 8. Limb lengthening nails & Passive & Long-term / permanent \\
+ & 9. Meniscal implants and cartilage scaffolds & Biologic / resorbable & Long-term / permanent \\
+ & 10. Partial hip replacement & Passive & Long-term / permanent \\
+ & 11. Partial knee replacement & Passive & Long-term / permanent \\
+ & 12. Reverse shoulder replacement & Passive & Long-term / permanent \\
+ & 13. Shoulder replacement & Passive & Long-term / permanent \\
+ & 14. Total hip replacement & Passive & Long-term / permanent \\
+ & 15. Total knee replacement & Passive & Long-term / permanent \\
+ & 16. Tumour endoprostheses & Passive & Long-term / permanent \\
+ & 17. Wrist and finger joint replacements & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 2: Spinal implants & Pedicle screws and spinal rods & Passive & Long-term / permanent \\
- & Spinal fixation plates & Passive & Long-term / permanent \\
- & Interbody fusion cages and expandable spinal cages & Passive & Long-term / permanent \\
- & Artificial cervical and lumbar discs & Passive & Long-term / permanent \\
- & Vertebral body replacement implants & Passive & Long-term / permanent \\
- & Interspinous spacers & Passive & Long-term / permanent \\
- & Sacroiliac joint fusion implants & Passive & Periodic replacement \\
- & Spinal tethering implants & Passive & Long-term / permanent \\
+Part 2: Spinal implants & 1. Artificial cervical and lumbar discs & Passive & Long-term / permanent \\
+ & 2. Interbody fusion cages and expandable spinal cages & Passive & Long-term / permanent \\
+ & 3. Interspinous spacers & Passive & Long-term / permanent \\
+ & 4. Pedicle screws and spinal rods & Passive & Long-term / permanent \\
+ & 5. Sacroiliac joint fusion implants & Passive & Periodic replacement \\
+ & 6. Spinal fixation plates & Passive & Long-term / permanent \\
+ & 7. Spinal tethering implants & Passive & Long-term / permanent \\
+ & 8. Vertebral body replacement implants & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 3: Tendon, ligament and soft-tissue implants & Artificial anterior and posterior cruciate ligaments & Passive & Long-term / permanent \\
- & Tendon reinforcement implants and rotator cuff scaffolds & Biologic / resorbable & Resorbable / remodeling \\
- & Suture anchors & Passive & Long-term / permanent \\
- & Interference screws and cortical fixation buttons & Passive & Long-term / permanent \\
- & Artificial ligament augmentation devices & Passive & Long-term / permanent \\
- & Acellular dermal matrices & Biologic / resorbable & Resorbable / remodeling \\
+Part 3: Tendon, ligament and soft-tissue implants & 1. Acellular dermal matrices & Biologic / resorbable & Resorbable / remodeling \\
+ & 2. Artificial anterior and posterior cruciate ligaments & Passive & Long-term / permanent \\
+ & 3. Artificial ligament augmentation devices & Passive & Long-term / permanent \\
+ & 4. Interference screws and cortical fixation buttons & Passive & Long-term / permanent \\
+ & 5. Suture anchors & Passive & Long-term / permanent \\
+ & 6. Tendon reinforcement implants and rotator cuff scaffolds & Biologic / resorbable & Resorbable / remodeling \\
 \addlinespace[3pt]
-Part 4: Cardiovascular implants & Cardiac pacemakers and leadless pacemakers & Active & Periodic replacement \\
- & Implantable cardioverter-defibrillators (ICDs) & Active & Periodic replacement \\
- & Cardiac resynchronisation devices & Active & Periodic replacement \\
- & Mechanical and biological heart valves & Passive & Long-term / permanent \\
- & Transcatheter aortic valves & Passive & Long-term / permanent \\
- & Mitral and tricuspid valve implants & Passive & Long-term / permanent \\
- & Annuloplasty rings & Passive & Long-term / permanent \\
- & Coronary artery stents & Passive & Long-term / permanent \\
- & Ventricular assist devices & Active & Long-term / permanent \\
- & Total artificial hearts & Active & Long-term / permanent \\
- & Atrial septal defect, ventricular septal defect and patent foramen ovale closure devices & Passive & Periodic replacement \\
- & Left atrial appendage occlusion devices & Passive & Long-term / permanent \\
- & Transcatheter edge-to-edge valve repair devices & Passive & Long-term / permanent \\
- & Implantable cardiac monitors & Active & Long-term / permanent \\
+Part 4: Cardiovascular implants & 1. Annuloplasty rings & Passive & Long-term / permanent \\
+ & 2. Atrial septal defect, ventricular septal defect and patent foramen ovale closure devices & Passive & Periodic replacement \\
+ & 3. Cardiac pacemakers and leadless pacemakers & Active & Periodic replacement \\
+ & 4. Cardiac resynchronisation devices & Active & Periodic replacement \\
+ & 5. Coronary artery stents & Passive & Long-term / permanent \\
+ & 6. Implantable cardiac monitors & Active & Long-term / permanent \\
+ & 7. Implantable cardioverter-defibrillators (ICDs) & Active & Periodic replacement \\
+ & 8. Left atrial appendage occlusion devices & Passive & Long-term / permanent \\
+ & 9. Mechanical and biological heart valves & Passive & Long-term / permanent \\
+ & 10. Mitral and tricuspid valve implants & Passive & Long-term / permanent \\
+ & 11. Total artificial hearts & Active & Long-term / permanent \\
+ & 12. Transcatheter aortic valves & Passive & Long-term / permanent \\
+ & 13. Transcatheter edge-to-edge valve repair devices & Passive & Long-term / permanent \\
+ & 14. Ventricular assist devices & Active & Long-term / permanent \\
 \addlinespace[3pt]
-Part 5: Vascular implants & Peripheral, carotid, renal and iliac artery stents & Passive & Long-term / permanent \\
- & Venous stents & Passive & Long-term / permanent \\
- & Aortic stent grafts & Passive & Long-term / permanent \\
- & Vascular bypass grafts and haemodialysis vascular grafts & Passive & Periodic replacement \\
- & Inferior vena cava filters & Passive & Long-term / permanent \\
- & Vascular occlusion plugs and embolisation coils & Passive & Long-term / permanent \\
- & Flow-diverting stents & Passive & Long-term / permanent \\
+Part 5: Vascular implants & 1. Aortic stent grafts & Passive & Long-term / permanent \\
+ & 2. Flow-diverting stents & Passive & Long-term / permanent \\
+ & 3. Inferior vena cava filters & Passive & Long-term / permanent \\
+ & 4. Peripheral, carotid, renal and iliac artery stents & Passive & Long-term / permanent \\
+ & 5. Vascular bypass grafts and haemodialysis vascular grafts & Passive & Periodic replacement \\
+ & 6. Vascular occlusion plugs and embolisation coils & Passive & Long-term / permanent \\
+ & 7. Venous stents & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 6: Neurosurgical implants & Deep brain stimulators & Active & Periodic replacement \\
- & Spinal cord stimulators & Active & Periodic replacement \\
- & Vagus nerve stimulators & Active & Periodic replacement \\
- & Responsive neurostimulation devices & Active & Periodic replacement \\
- & Peripheral nerve stimulators & Active & Long-term / permanent \\
- & Ventriculoperitoneal and ventriculoatrial shunts & Passive & Long-term / permanent \\
- & Intracranial pressure monitoring implants & Active & Long-term / permanent \\
- & Cranial fixation plates and cranioplasty implants & Passive & Long-term / permanent \\
- & Cerebral aneurysm clips & Passive & Long-term / permanent \\
- & Brain--computer interface implants & Investigational & Investigational \\
- & Artificial dura mater grafts & Passive & Long-term / permanent \\
- & Intrathecal baclofen pumps & Active & Periodic replacement \\
+Part 6: Neurosurgical implants & 1. Artificial dura mater grafts & Passive & Long-term / permanent \\
+ & 2. Brain--computer interface implants & Investigational & Investigational \\
+ & 3. Cerebral aneurysm clips & Passive & Long-term / permanent \\
+ & 4. Cranial fixation plates and cranioplasty implants & Passive & Long-term / permanent \\
+ & 5. Deep brain stimulators & Active & Periodic replacement \\
+ & 6. Intracranial pressure monitoring implants & Active & Long-term / permanent \\
+ & 7. Intrathecal baclofen pumps & Active & Periodic replacement \\
+ & 8. Peripheral nerve stimulators & Active & Long-term / permanent \\
+ & 9. Responsive neurostimulation devices & Active & Periodic replacement \\
+ & 10. Spinal cord stimulators & Active & Periodic replacement \\
+ & 11. Vagus nerve stimulators & Active & Periodic replacement \\
+ & 12. Ventriculoperitoneal and ventriculoatrial shunts & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 7: Ophthalmic implants & Monofocal, multifocal, toric and extended depth-of-focus intraocular lenses & Passive & Long-term / permanent \\
- & Phakic intraocular lenses & Passive & Long-term / permanent \\
- & Artificial iris implants & Passive & Long-term / permanent \\
- & Glaucoma drainage implants and trabecular micro-bypass stents & Passive & Long-term / permanent \\
- & Retinal prostheses & Active & Long-term / permanent \\
- & Artificial corneas & Passive & Long-term / permanent \\
- & Orbital implants & Passive & Long-term / permanent \\
- & Scleral buckles & Passive & Long-term / permanent \\
- & Capsular tension rings & Passive & Long-term / permanent \\
- & Intracorneal ring segments & Passive & Long-term / permanent \\
- & Intravitreal drug-delivery implants & Drug-delivery & Resorbable / remodeling \\
+Part 7: Ophthalmic implants & 1. Artificial corneas & Passive & Long-term / permanent \\
+ & 2. Artificial iris implants & Passive & Long-term / permanent \\
+ & 3. Capsular tension rings & Passive & Long-term / permanent \\
+ & 4. Glaucoma drainage implants and trabecular micro-bypass stents & Passive & Long-term / permanent \\
+ & 5. Intracorneal ring segments & Passive & Long-term / permanent \\
+ & 6. Intravitreal drug-delivery implants & Drug-delivery & Resorbable / remodeling \\
+ & 7. Monofocal, multifocal, toric and extended depth-of-focus intraocular lenses & Passive & Long-term / permanent \\
+ & 8. Orbital implants & Passive & Long-term / permanent \\
+ & 9. Phakic intraocular lenses & Passive & Long-term / permanent \\
+ & 10. Retinal prostheses & Active & Long-term / permanent \\
+ & 11. Scleral buckles & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 8: Otological and hearing implants & Cochlear implants & Active & Long-term / permanent \\
- & Auditory brainstem implants & Active & Long-term / permanent \\
- & Bone-anchored hearing implants & Active & Long-term / permanent \\
- & Active middle-ear implants & Active & Long-term / permanent \\
- & Stapes prostheses & Passive & Long-term / permanent \\
- & Partial and total ossicular replacement prostheses & Passive & Long-term / permanent \\
- & Tympanostomy tubes & Passive & Temporary \\
+Part 8: Otological and hearing implants & 1. Active middle-ear implants & Active & Long-term / permanent \\
+ & 2. Auditory brainstem implants & Active & Long-term / permanent \\
+ & 3. Bone-anchored hearing implants & Active & Long-term / permanent \\
+ & 4. Cochlear implants & Active & Long-term / permanent \\
+ & 5. Partial and total ossicular replacement prostheses & Passive & Long-term / permanent \\
+ & 6. Stapes prostheses & Passive & Long-term / permanent \\
+ & 7. Tympanostomy tubes & Passive & Temporary \\
 \addlinespace[3pt]
-Part 9: Dental implants & Endosteal dental implants & Passive & Long-term / permanent \\
- & Subperiosteal dental implants & Passive & Long-term / permanent \\
- & Zygomatic and pterygoid implants & Passive & Long-term / permanent \\
- & Mini dental implants & Passive & Long-term / permanent \\
- & Implant-supported dental bridges and dentures & Passive & Long-term / permanent \\
- & Orthodontic temporary anchorage devices & Passive & Long-term / permanent \\
- & Dental bone grafts & Biologic / resorbable & Long-term / permanent \\
+Part 9: Dental implants & 1. Dental bone grafts & Biologic / resorbable & Long-term / permanent \\
+ & 2. Endosteal dental implants & Passive & Long-term / permanent \\
+ & 3. Implant-supported dental bridges and dentures & Passive & Long-term / permanent \\
+ & 4. Mini dental implants & Passive & Long-term / permanent \\
+ & 5. Orthodontic temporary anchorage devices & Passive & Long-term / permanent \\
+ & 6. Subperiosteal dental implants & Passive & Long-term / permanent \\
+ & 7. Zygomatic and pterygoid implants & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 10: Oral and maxillofacial implants & Mandibular reconstruction plates & Passive & Long-term / permanent \\
- & Maxillary reconstruction implants & Passive & Long-term / permanent \\
- & Temporomandibular joint prostheses & Passive & Long-term / permanent \\
- & Chin and cheek implants & Passive & Long-term / permanent \\
- & Orbital floor implants & Passive & Long-term / permanent \\
- & Facial reconstruction meshes & Passive & Long-term / permanent \\
- & Palatal implants & Passive & Long-term / permanent \\
+Part 10: Oral and maxillofacial implants & 1. Chin and cheek implants & Passive & Long-term / permanent \\
+ & 2. Facial reconstruction meshes & Passive & Long-term / permanent \\
+ & 3. Mandibular reconstruction plates & Passive & Long-term / permanent \\
+ & 4. Maxillary reconstruction implants & Passive & Long-term / permanent \\
+ & 5. Orbital floor implants & Passive & Long-term / permanent \\
+ & 6. Palatal implants & Passive & Long-term / permanent \\
+ & 7. Temporomandibular joint prostheses & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 11: Respiratory and thoracic implants & Tracheal and bronchial stents & Passive & Long-term / permanent \\
- & Endobronchial valves and coils & Passive & Long-term / permanent \\
- & Diaphragm pacing devices & Active & Long-term / permanent \\
- & Hypoglossal nerve stimulators & Active & Periodic replacement \\
- & Rib fixation plates and sternal fixation implants & Passive & Long-term / permanent \\
- & Chest wall reconstruction prostheses & Passive & Long-term / permanent \\
- & Pleural access ports & Passive & Long-term / permanent \\
+Part 11: Respiratory and thoracic implants & 1. Chest wall reconstruction prostheses & Passive & Long-term / permanent \\
+ & 2. Diaphragm pacing devices & Active & Long-term / permanent \\
+ & 3. Endobronchial valves and coils & Passive & Long-term / permanent \\
+ & 4. Hypoglossal nerve stimulators & Active & Periodic replacement \\
+ & 5. Pleural access ports & Passive & Long-term / permanent \\
+ & 6. Rib fixation plates and sternal fixation implants & Passive & Long-term / permanent \\
+ & 7. Tracheal and bronchial stents & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 12: ENT and laryngeal implants & Vocal cord medialisation implants & Passive & Long-term / permanent \\
- & Laryngeal framework implants & Passive & Long-term / permanent \\
- & Tracheoesophageal voice prostheses & Passive & Temporary \\
- & Nasal septal buttons and nasal valve support implants & Passive & Long-term / permanent \\
- & Lacrimal drainage stents & Passive & Long-term / permanent \\
- & Drug-eluting sinus implants & Drug-delivery & Temporary \\
- & Eustachian tube ventilation implants & Passive & Long-term / permanent \\
+Part 12: ENT and laryngeal implants & 1. Drug-eluting sinus implants & Drug-delivery & Temporary \\
+ & 2. Eustachian tube ventilation implants & Passive & Long-term / permanent \\
+ & 3. Lacrimal drainage stents & Passive & Long-term / permanent \\
+ & 4. Laryngeal framework implants & Passive & Long-term / permanent \\
+ & 5. Nasal septal buttons and nasal valve support implants & Passive & Long-term / permanent \\
+ & 6. Tracheoesophageal voice prostheses & Passive & Temporary \\
+ & 7. Vocal cord medialisation implants & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 13: Gastrointestinal implants & Oesophageal, duodenal and colonic stents & Passive & Long-term / permanent \\
- & Gastric electrical stimulators & Active & Periodic replacement \\
- & Adjustable gastric bands & Passive & Long-term / permanent \\
- & Biliary and pancreatic duct stents & Passive & Temporary \\
- & Magnetic sphincter augmentation devices & Passive & Long-term / permanent \\
- & Artificial anal sphincters & Passive & Long-term / permanent \\
- & Sacral nerve stimulators & Active & Periodic replacement \\
- & Gastrointestinal anastomotic compression devices & Passive & Long-term / permanent \\
+Part 13: Gastrointestinal implants & 1. Adjustable gastric bands & Passive & Long-term / permanent \\
+ & 2. Artificial anal sphincters & Passive & Long-term / permanent \\
+ & 3. Biliary and pancreatic duct stents & Passive & Temporary \\
+ & 4. Gastric electrical stimulators & Active & Periodic replacement \\
+ & 5. Gastrointestinal anastomotic compression devices & Passive & Long-term / permanent \\
+ & 6. Magnetic sphincter augmentation devices & Passive & Long-term / permanent \\
+ & 7. Oesophageal, duodenal and colonic stents & Passive & Long-term / permanent \\
+ & 8. Sacral nerve stimulators & Active & Periodic replacement \\
 \addlinespace[3pt]
-Part 14: Abdominal and hernia implants & Inguinal, umbilical, incisional and ventral hernia meshes & Passive & Long-term / permanent \\
- & Hiatal and parastomal hernia meshes & Passive & Resorbable / remodeling \\
- & Biological surgical meshes & Biologic / resorbable & Long-term / permanent \\
- & Bioresorbable surgical meshes & Biologic / resorbable & Resorbable / remodeling \\
+Part 14: Abdominal and hernia implants & 1. Biological surgical meshes & Biologic / resorbable & Long-term / permanent \\
+ & 2. Bioresorbable surgical meshes & Biologic / resorbable & Resorbable / remodeling \\
+ & 3. Hiatal and parastomal hernia meshes & Passive & Resorbable / remodeling \\
+ & 4. Inguinal, umbilical, incisional and ventral hernia meshes & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 15: Urological implants & Ureteral stents & Passive & Temporary \\
- & Urethral stents & Passive & Long-term / permanent \\
- & Artificial urinary sphincters and male urinary slings & Passive & Long-term / permanent \\
- & Inflatable and malleable penile prostheses & Passive & Long-term / permanent \\
- & Testicular prostheses & Passive & Long-term / permanent \\
- & Prostatic urethral lift implants & Passive & Long-term / permanent \\
- & Sacral neuromodulation devices & Active & Periodic replacement \\
+Part 15: Urological implants & 1. Artificial urinary sphincters and male urinary slings & Passive & Long-term / permanent \\
+ & 2. Inflatable and malleable penile prostheses & Passive & Long-term / permanent \\
+ & 3. Prostatic urethral lift implants & Passive & Long-term / permanent \\
+ & 4. Sacral neuromodulation devices & Active & Periodic replacement \\
+ & 5. Testicular prostheses & Passive & Long-term / permanent \\
+ & 6. Ureteral stents & Passive & Temporary \\
+ & 7. Urethral stents & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 16: Gynaecological and reproductive implants & Copper and hormonal intrauterine devices & Drug-delivery & Temporary \\
- & Subdermal contraceptive implants & Drug-delivery & Long-term / permanent \\
- & Midurethral slings & Passive & Long-term / permanent \\
- & Pelvic organ prolapse meshes and sacrocolpopexy meshes & Passive & Long-term / permanent \\
- & Cervical cerclage implants & Passive & Temporary \\
+Part 16: Gynaecological and reproductive implants & 1. Cervical cerclage implants & Passive & Temporary \\
+ & 2. Copper and hormonal intrauterine devices & Drug-delivery & Temporary \\
+ & 3. Midurethral slings & Passive & Long-term / permanent \\
+ & 4. Pelvic organ prolapse meshes and sacrocolpopexy meshes & Passive & Long-term / permanent \\
+ & 5. Subdermal contraceptive implants & Drug-delivery & Long-term / permanent \\
 \addlinespace[3pt]
-Part 17: Breast implants & Silicone and saline breast implants & Passive & Long-term / permanent \\
- & Breast tissue expanders & Passive & Long-term / permanent \\
- & Breast reconstruction scaffolds & Biologic / resorbable & Long-term / permanent \\
- & Implantable breast tissue markers & Passive & Long-term / permanent \\
+Part 17: Breast implants & 1. Breast reconstruction scaffolds & Biologic / resorbable & Long-term / permanent \\
+ & 2. Breast tissue expanders & Passive & Long-term / permanent \\
+ & 3. Implantable breast tissue markers & Passive & Long-term / permanent \\
+ & 4. Silicone and saline breast implants & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 18: Plastic and cosmetic implants & Gluteal, calf and pectoral implants & Passive & Long-term / permanent \\
- & Biceps and triceps implants & Passive & Long-term / permanent \\
- & Nasal, lip and temporal implants & Passive & Long-term / permanent \\
- & Soft-tissue augmentation implants & Passive & Long-term / permanent \\
- & Dermal regeneration matrices & Biologic / resorbable & Long-term / permanent \\
- & Subcutaneous tissue expanders & Passive & Long-term / permanent \\
+Part 18: Plastic and cosmetic implants & 1. Biceps and triceps implants & Passive & Long-term / permanent \\
+ & 2. Dermal regeneration matrices & Biologic / resorbable & Long-term / permanent \\
+ & 3. Gluteal, calf and pectoral implants & Passive & Long-term / permanent \\
+ & 4. Nasal, lip and temporal implants & Passive & Long-term / permanent \\
+ & 5. Soft-tissue augmentation implants & Passive & Long-term / permanent \\
+ & 6. Subcutaneous tissue expanders & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 19: Endocrine and metabolic implants & Implantable insulin pumps & Active & Periodic replacement \\
- & Implantable continuous glucose monitoring sensors & Active & Periodic replacement \\
- & Hormone-releasing pellets & Drug-delivery & Periodic replacement \\
- & Encapsulated pancreatic islet implants & Investigational & Investigational \\
- & Bioartificial pancreas implants & Investigational & Investigational \\
+Part 19: Endocrine and metabolic implants & 1. Bioartificial pancreas implants & Investigational & Investigational \\
+ & 2. Encapsulated pancreatic islet implants & Investigational & Investigational \\
+ & 3. Hormone-releasing pellets & Drug-delivery & Periodic replacement \\
+ & 4. Implantable continuous glucose monitoring sensors & Active & Periodic replacement \\
+ & 5. Implantable insulin pumps & Active & Periodic replacement \\
 \addlinespace[3pt]
-Part 20: Drug-delivery implants & Implantable chemotherapy ports & Drug-delivery & Temporary \\
- & Implantable infusion pumps & Active & Periodic replacement \\
- & Intrathecal pain medication pumps & Active & Periodic replacement \\
- & Antibiotic-releasing implants & Drug-delivery & Resorbable / remodeling \\
- & Biodegradable drug-eluting wafers & Drug-delivery & Temporary \\
- & Hormonal drug-delivery implants & Drug-delivery & Long-term / permanent \\
- & Implantable opioid antagonist delivery systems & Drug-delivery & Long-term / permanent \\
+Part 20: Drug-delivery implants & 1. Antibiotic-releasing implants & Drug-delivery & Resorbable / remodeling \\
+ & 2. Biodegradable drug-eluting wafers & Drug-delivery & Temporary \\
+ & 3. Hormonal drug-delivery implants & Drug-delivery & Long-term / permanent \\
+ & 4. Implantable chemotherapy ports & Drug-delivery & Temporary \\
+ & 5. Implantable infusion pumps & Active & Periodic replacement \\
+ & 6. Implantable opioid antagonist delivery systems & Drug-delivery & Long-term / permanent \\
+ & 7. Intrathecal pain medication pumps & Active & Periodic replacement \\
 \addlinespace[3pt]
-Part 21: Oncology implants & Brachytherapy radioactive seeds & Oncology / marker & Long-term / permanent \\
- & Brachytherapy applicator implants & Oncology / marker & Temporary \\
- & Fiducial markers & Oncology / marker & Long-term / permanent \\
- & Tumour reconstruction prostheses & Passive & Long-term / permanent \\
- & Radioactive microspheres & Oncology / marker & Long-term / permanent \\
- & Intracavitary chemotherapy implants & Drug-delivery & Long-term / permanent \\
+Part 21: Oncology implants & 1. Brachytherapy applicator implants & Oncology / marker & Temporary \\
+ & 2. Brachytherapy radioactive seeds & Oncology / marker & Long-term / permanent \\
+ & 3. Fiducial markers & Oncology / marker & Long-term / permanent \\
+ & 4. Intracavitary chemotherapy implants & Drug-delivery & Long-term / permanent \\
+ & 5. Radioactive microspheres & Oncology / marker & Long-term / permanent \\
+ & 6. Tumour reconstruction prostheses & Passive & Long-term / permanent \\
 \addlinespace[3pt]
-Part 22: Emerging and experimental implants & Bioengineered organ implants & Investigational & Investigational \\
- & Bioprinted tissue implants & Investigational & Investigational \\
- & Implantable biosensors & Investigational & Investigational \\
- & Wireless neural interfaces & Investigational & Investigational \\
- & Smart orthopaedic implants & Investigational & Investigational \\
- & Bioresorbable electronic implants & Investigational & Investigational \\
- & Artificial kidney implants & Investigational & Investigational \\
- & Implantable oxygenation devices & Investigational & Investigational \\
- & Bioengineered cartilage implants & Investigational & Investigational \\
- & Stem-cell-containing tissue scaffolds & Investigational & Investigational \\
+Part 22: Emerging and experimental implants & 1. Artificial kidney implants & Investigational & Investigational \\
+ & 2. Bioengineered cartilage implants & Investigational & Investigational \\
+ & 3. Bioengineered organ implants & Investigational & Investigational \\
+ & 4. Bioprinted tissue implants & Investigational & Investigational \\
+ & 5. Bioresorbable electronic implants & Investigational & Investigational \\
+ & 6. Implantable biosensors & Investigational & Investigational \\
+ & 7. Implantable oxygenation devices & Investigational & Investigational \\
+ & 8. Smart orthopaedic implants & Investigational & Investigational \\
+ & 9. Stem-cell-containing tissue scaffolds & Investigational & Investigational \\
+ & 10. Wireless neural interfaces & Investigational & Investigational \\
 \addlinespace[3pt]
 \end{longtable}
 \endgroup
