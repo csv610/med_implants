@@ -13,16 +13,17 @@ The chapters cover orthopaedic, spinal, cardiovascular, vascular, neurosurgical,
 
 ## Build
 
-The source uses standard LaTeX packages and `makeindex`. With a TeX Live installation that includes `latexmk`, build the PDF from this directory with:
+The source uses standard LaTeX packages. Build the PDF from this directory using only `pdflatex` (run twice so the table of contents and cross-references resolve):
 
 ```sh
-latexmk -pdf -interaction=nonstopmode -halt-on-error med_implants.tex
+pdflatex -interaction=nonstopmode -halt-on-error med_implants.tex
+pdflatex -interaction=nonstopmode -halt-on-error med_implants.tex
 ```
 
 To remove auxiliary build files while retaining the PDF:
 
 ```sh
-latexmk -c med_implants.tex
+rm -f med_implants.aux med_implants.idx med_implants.ilg med_implants.ind med_implants.log med_implants.out med_implants.toc
 ```
 
 ## Clinical and safety notes
