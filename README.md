@@ -1,0 +1,44 @@
+# Encyclopedia of Medical Implants
+
+**Principles, Types, Applications and Clinical Outcomes**
+
+This repository contains a LaTeX book introducing medical implants across 22 anatomical systems and clinical specialties. It catalogues representative passive, active, temporary, permanent, and bioresorbable devices, with concise profiles covering intended benefits, trade-offs, service life, daily-life considerations, safety, routine follow-up, and MRI questions.
+
+## Contents
+
+- [`med_implants.tex`](med_implants.tex) — LaTeX source for the book.
+- [`med_implants.pdf`](med_implants.pdf) — compiled 93-page edition.
+
+The chapters cover orthopaedic, spinal, cardiovascular, vascular, neurosurgical, ophthalmic, hearing, dental, maxillofacial, respiratory, gastrointestinal, abdominal, urological, gynaecological, breast, plastic, ENT, endocrine, drug-delivery, oncology, soft-tissue, and emerging implants.
+
+## Build
+
+The source uses standard LaTeX packages and `makeindex`. With a TeX Live installation that includes `latexmk`, build the PDF from this directory with:
+
+```sh
+latexmk -pdf -interaction=nonstopmode -halt-on-error med_implants.tex
+```
+
+To remove auxiliary build files while retaining the PDF:
+
+```sh
+latexmk -c med_implants.tex
+```
+
+## Clinical and safety notes
+
+This is an educational overview, not a treatment guideline or a substitute for advice from qualified clinicians. The 22-part classification is editorial rather than regulatory. Devices grouped under one heading can have different designs, indications, risks, regulatory status, and evidence; some are temporary, experimental, restricted, or no longer routinely used.
+
+The device profiles are general summaries. They do not establish the lifespan, MRI status, follow-up interval, or emergency plan for a particular product. Lifespan varies with device design, patient factors, use, healing, and complications. For a specific implant, consult its current instructions for use, implant card, treating team, and relevant local regulator.
+
+Metal alone does not determine MRI suitability. Before an MRI, identify the exact implant and components and have the MR safety team check current manufacturer labeling and all scan conditions. MR Conditional devices may be scanned only when their specified conditions are met. Do not infer MRI safety from a material name, device category, or previous scan.
+
+The source includes links to general FDA and American College of Radiology MRI guidance. These references support the general safety discussion; they do not clear any individual implant for MRI.
+
+## Images
+
+Manufacturer product images have not yet been added. The current edition is text-based and contains no device illustrations.
+
+## Scope and contributions
+
+This book is a multidisciplinary starting point and is not a comprehensive device database. Corrections, suggestions for authoritative sources, and improvements to device-specific coverage are welcome through GitHub issues or pull requests.
