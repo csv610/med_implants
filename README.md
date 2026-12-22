@@ -6,7 +6,8 @@ This repository contains a LaTeX book introducing medical implants across 22 cli
 
 ## Contents
 
-- [`med_implants.tex`](med_implants.tex) — LaTeX source for the book (compile locally with `pdflatex` to generate `med_implants.pdf`; PDFs are excluded from version control).
+- [`med_implants.tex`](med_implants.tex) — main LaTeX book file (compile locally with `pdflatex` to generate `med_implants.pdf`; PDFs are excluded from version control).
+- [`chapters/`](chapters/) — 172 individual `.tex` files, one standalone chapter per implant (included via `\input{...}`).
 
 The chapters cover orthopaedic, spinal, cardiovascular, vascular, neurosurgical, ophthalmic, hearing, dental, maxillofacial, respiratory, gastrointestinal, abdominal, urological, gynaecological, breast, plastic, ENT, endocrine, drug-delivery, oncology, soft-tissue, and emerging implants.
 
