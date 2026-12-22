@@ -2,7 +2,7 @@
 
 **Principles, Types, Applications and Clinical Outcomes**
 
-This repository contains a LaTeX book introducing medical implants across 22 anatomical systems and clinical specialties. It catalogues representative passive, active, temporary, permanent, and bioresorbable devices, with concise profiles covering intended benefits, trade-offs, service life, daily-life considerations, safety, routine follow-up, and MRI questions.
+This repository contains a LaTeX book introducing medical implants across 22 clinical specialty **Parts**, with a dedicated standalone **Chapter** for each of 172 representative passive, active, temporary, permanent, biologic, drug-delivery, and investigational devices. Each implant chapter covers expected benefits, risks and trade-offs, typical service life, recovery and daily life, MRI considerations, safety and checkups, and practical questions for clinicians. A master classification table appears in **Appendix A**.
 
 ## Contents
 
