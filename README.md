@@ -38,7 +38,7 @@ The source includes links to general FDA and American College of Radiology MRI g
 
 ## Images
 
-Manufacturer product images have not yet been added. The current edition is text-based and contains no device illustrations.
+The [`images/`](images/) directory contains a pilot set of 10 schematic medical illustrations (JPEG) embedded into major chapters: total hip replacement, total knee replacement, cardiac pacemaker, coronary artery stent, deep brain stimulator, intraocular lens, cochlear implant, endosteal dental implant, breast implant, and chemotherapy port. Illustrations for the remaining chapters can be added progressively using the `\implantfigure{...}{...}` macro.
 
 ## Scope and contributions
 

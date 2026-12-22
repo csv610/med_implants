@@ -9,6 +9,14 @@
 \usepackage{xcolor}
 \usepackage{booktabs}
 \usepackage{longtable}
+\usepackage{graphicx}
+\graphicspath{{images/}}
+\newcommand{\implantfigure}[2]{%
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.58\textwidth,height=0.34\textheight,keepaspectratio]{#1}
+    \caption{#2}
+  \end{figure}}
 \setcounter{tocdepth}{0}
 \counterwithin*{chapter}{part}
 \renewcommand{\theHchapter}{\thepart.\arabic{chapter}}
