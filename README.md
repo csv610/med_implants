@@ -6,8 +6,7 @@ This repository contains a LaTeX book introducing medical implants across 22 ana
 
 ## Contents
 
-- [`med_implants.tex`](med_implants.tex) — LaTeX source for the book.
-- [`med_implants.pdf`](med_implants.pdf) — compiled 93-page edition.
+- [`med_implants.tex`](med_implants.tex) — LaTeX source for the book (compile locally with `pdflatex` to generate `med_implants.pdf`; PDFs are excluded from version control).
 
 The chapters cover orthopaedic, spinal, cardiovascular, vascular, neurosurgical, ophthalmic, hearing, dental, maxillofacial, respiratory, gastrointestinal, abdominal, urological, gynaecological, breast, plastic, ENT, endocrine, drug-delivery, oncology, soft-tissue, and emerging implants.
 
@@ -23,7 +22,7 @@ pdflatex -interaction=nonstopmode -halt-on-error med_implants.tex
 To remove auxiliary build files while retaining the PDF:
 
 ```sh
-rm -f med_implants.aux med_implants.idx med_implants.ilg med_implants.ind med_implants.log med_implants.out med_implants.toc
+rm -f med_implants.aux med_implants.log med_implants.out med_implants.toc
 ```
 
 ## Clinical and safety notes

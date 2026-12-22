@@ -1,1 +1,9 @@
 *.pdf
+*.aux
+*.idx
+*.ilg
+*.ind
+*.log
+*.out
+*.toc
+texput.log
